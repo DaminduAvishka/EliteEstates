@@ -1,0 +1,8 @@
+{
+  "name": "EliteEstates",
+  "description": "Experience premium real estate advisory with EliteEstates. Discover luxury listing properties, estimate monthly mortgage payments, and schedule direct advisory consultations with top certified brokers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
